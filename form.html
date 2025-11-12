@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Personal Details Form</title>
+  <style>
+    form { max-width:600px; margin:20px auto; font-family: Arial, sans-serif; }
+    label { display:block; margin-top:10px; }
+    input[type="text"], input[type="email"], input[type="password"], select { width:100%; padding:8px; box-sizing:border-box; }
+    .inline { display:inline-block; margin-right:10px; }
+  </style>
+</head>
+<body>
+  <form action="#" method="post">
+    <h2>Enter Your Personal Details</h2>
+
+    <label>Full Name:
+      <input type="text" name="fullname" required>
+    </label>
+
+    <label>Email:
+      <input type="email" name="email" required>
+    </label>
+
+    <label>Password:
+      <input type="password" name="password" required>
+    </label>
+
+    <label>Gender:
+      <span class="inline"><input type="radio" name="gender" value="male"> Male</span>
+      <span class="inline"><input type="radio" name="gender" value="female"> Female</span>
+      <span class="inline"><input type="radio" name="gender" value="other"> Other</span>
+    </label>
+
+    <label>Hobbies:
+      <span class="inline"><input type="checkbox" name="hobby" value="reading"> Reading</span>
+      <span class="inline"><input type="checkbox" name="hobby" value="sports"> Sports</span>
+      <span class="inline"><input type="checkbox" name="hobby" value="music"> Music</span>
+    </label>
+
+    <label>Department:
+      <select name="dept">
+        <option>Computer Science</option>
+        <option>Electronics</option>
+        <option>Mechanical</option>
+      </select>
+    </label>
+
+    <p><button type="submit">Submit</button></p>
+  </form>
+</body>
+</html>
